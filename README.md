@@ -3,6 +3,7 @@
   <a href="https://github.com/jutsustudio/tanaki">tanaki</a> ·
   <a href="https://github.com/jutsustudio/manga-translate">manga-translate</a> ·
   <b>novel-translate</b> ·
+  <a href="https://github.com/jutsustudio/chapter-tracker">chapter-tracker</a> ·
   <a href="https://mangaki.app/blog/">Blog</a>
 </p>
 
@@ -306,6 +307,8 @@ or pull requests that include copyrighted chapters.
   iPad ([source](https://github.com/jutsustudio/mangaki)).
 - [tanaki](https://github.com/jutsustudio/tanaki): a tiny Komga-compatible server for a folder
   of CBZ files.
+- [chapter-tracker](https://github.com/jutsustudio/chapter-tracker): your own reading list for
+  manga, manhwa, manhua and novels on Cloudflare's free plan.
 
 ## License
 
