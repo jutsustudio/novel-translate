@@ -1,4 +1,12 @@
 <p align="center">
+  <a href="https://github.com/jutsustudio/mangaki">Mangaki</a> ·
+  <a href="https://github.com/jutsustudio/tanaki">tanaki</a> ·
+  <a href="https://github.com/jutsustudio/manga-translate">manga-translate</a> ·
+  <b>novel-translate</b> ·
+  <a href="https://mangaki.app/blog/">Blog</a>
+</p>
+
+<p align="center">
   <img src="docs/hero.png" alt="novel-translate: translate web novels chapter by chapter with any chat model" width="100%">
 </p>
 
@@ -13,8 +21,7 @@
   <a href="https://mangaki.app/novel-translate/">Website</a> ·
   <a href="#install">Install</a> ·
   <a href="#quick-start">Quick start</a> ·
-  <a href="#how-it-works">How it works</a> ·
-  <a href="https://mangaki.app/">Mangaki app</a>
+  <a href="#how-it-works">How it works</a>
 </p>
 
 ---
@@ -290,6 +297,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and the pull request checklist.
 
 Please translate only works you have the right to translate, and do not open issues
 or pull requests that include copyrighted chapters.
+
+## Related
+
+- [manga-translate](https://github.com/jutsustudio/manga-translate): translates manga and manhwa
+  pages on your own machine with any OpenAI-compatible API.
+- [Mangaki](https://mangaki.app/): a calm reader for manga, manhwa and webtoons on iPhone and
+  iPad ([source](https://github.com/jutsustudio/mangaki)).
+- [tanaki](https://github.com/jutsustudio/tanaki): a tiny Komga-compatible server for a folder
+  of CBZ files.
 
 ## License
 
