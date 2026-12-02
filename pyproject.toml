@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novel-translate"
+version = "0.1.0"
+description = "Translate web novels chapter by chapter with any OpenAI-compatible API: glossary, continuity, validation and an LLM critic"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["web novel", "light novel", "translation", "llm", "glossary"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = [
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/jutsustudio/novel-translate"
+Issues = "https://github.com/jutsustudio/novel-translate/issues"
+
+[project.scripts]
+novel-translate = "novel_translate.cli:main"
+
+[tool.setuptools]
+packages = ["novel_translate"]
+
+[tool.setuptools.package-data]
+novel_translate = ["prompts/*.md", "prompts/lang/*.md", "prompts/genre/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

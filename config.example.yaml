@@ -1,0 +1,37 @@
+# Copy to config.yaml and pass it with --config. Every key is optional;
+# anything left out keeps its built-in default.
+
+source:
+  lang: zh              # language of the raws: zh, ja, ko, en, ...
+  title: ""             # series title, shown to the model as context
+  description: ""       # short synopsis, helps the critic judge tone
+
+targets: [en]           # one or more target languages
+genre: null             # prompt preset: xianxia, murim (or null)
+
+llm:
+  api_base: null        # empty = $OPENAI_BASE_URL or api.openai.com
+  model: null           # empty = $OPENAI_MODEL
+  max_tokens: 32000
+  timeout: 240          # seconds per request
+  retries: 4
+  reasoning_effort: null  # low | medium | high, only for models that take it
+
+translate:
+  glossary: null        # path to a glossary file (see glossary.example.txt)
+  rules: null           # path to extra series rules appended to the prompt
+  concurrency: 4        # chapters translated in parallel
+  context_chapters: 2   # closing paragraphs of N previous chapters as context
+  chunk_threshold: 30   # chapters longer than this many paragraphs are chunked
+  chunk_size: 20
+  chunk_retries: 5
+  chapter_budget_s: 900 # give up on a chapter after this many seconds
+
+critic:
+  enabled: false
+  model: null           # empty = llm.model
+  min_score: 4          # languages scored below this are re-translated
+  batch: 5              # chapters reviewed per request
+
+paths:
+  output: out

@@ -1,0 +1,12 @@
+# Glossary: one entry per line, "source = translation (note)".
+# Lines starting with # are comments. Only entries whose source term appears
+# in a chapter are sent with that chapter, so a long glossary costs nothing.
+# Mark a character's gender so gendered languages agree with it.
+#
+# Example for a made-up xianxia series, "The Jade Lantern Sect":
+
+林雪 = Lin Xue / Линь Сюэ (character, female)
+陆沉 = Lu Chen / Лу Чэнь (character, male)
+玉灯宗 = Jade Lantern Sect / Секта Нефритового Фонаря (organization)
+青岚峰 = Azure Mist Peak / Пик Лазурного Тумана (place)
+筑基 = Foundation Establishment / Закладка Основания (cultivation realm)
