@@ -62,8 +62,8 @@ LM Studio, or your own server. With a local model nothing leaves your computer.
   entries that occur in it.
 - The closing paragraphs of the previous chapters go along as context, so voice,
   pronouns and running scenes carry over.
-- Genre presets for xianxia and murim, language rules for English and Russian, and
-  your own series rules on top.
+- Genre presets for xianxia and murim, language rules for English, Russian, Spanish,
+  Portuguese, Indonesian and Vietnamese, and your own series rules on top.
 
 **Checks its own work**
 
@@ -96,7 +96,7 @@ export the variables):
 
 ```bash
 export OPENAI_API_KEY=sk-...
-export OPENAI_MODEL=gpt-4.1
+export OPENAI_MODEL=gpt-6.2-sol
 ```
 
 Put the chapters in a folder, one file each. A `.txt` or `.md` file has the title on
@@ -147,9 +147,9 @@ Some working setups:
 
 | Provider | `OPENAI_BASE_URL` | `OPENAI_MODEL` (example) |
 |---|---|---|
-| OpenAI | *(empty)* | `gpt-4.1` |
-| OpenRouter | `https://openrouter.ai/api/v1` | `deepseek/deepseek-chat` |
-| Ollama | `http://localhost:11434/v1` | `qwen2.5:14b` |
+| OpenAI | *(empty)* | `gpt-6.2-sol` |
+| OpenRouter | `https://openrouter.ai/api/v1` | `deepseek/deepseek-v4-pro` |
+| Ollama | `http://localhost:11434/v1` | `qwen3.8:27b` |
 | LM Studio | `http://localhost:1234/v1` | the model you loaded |
 
 Translation quality depends almost entirely on the model. Small local models handle
@@ -213,7 +213,9 @@ earlier ones:
 
 1. **Base rules** — faithful translation, paragraph structure, output markers.
 2. **Target-language rules** — [`prompts/lang/`](novel_translate/prompts/lang)
-   (English, Russian): typography, dialogue punctuation, how to render names.
+   (`en`, `ru`, `es`, `pt`, `id`, `vi`): typography, dialogue punctuation,
+   forms of address, how to render names. Other target languages work with the
+   base rules alone.
 3. **Genre preset** — [`prompts/genre/`](novel_translate/prompts/genre)
    (`xianxia`, `murim`): cultivation ranks, martial-arts titles, forms of address.
 4. **Series rules** — your `--rules` file, for anything specific to one novel.
@@ -243,7 +245,7 @@ translate:
 
 critic:
   enabled: true
-  model: gpt-4.1      # can differ from the translator
+  model: gpt-6.2-astra   # can differ from the translator
   min_score: 4
 ```
 
@@ -258,7 +260,7 @@ One JSON file per chapter and language, `out/<lang>/<number>.json`:
   "paragraphs": ["…", "…"],
   "word_count": 2140,
   "translated_from": "zh",
-  "translation_model": "gpt-4.1",
+  "translation_model": "gpt-6.2-sol",
   "quality_score": 5,
   "critiqued": true
 }

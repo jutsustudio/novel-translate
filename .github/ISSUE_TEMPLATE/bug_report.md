@@ -12,7 +12,7 @@ labels: bug
 novel-translate run ...
 ```
 
-**Model and API** (e.g. `gpt-4.1` on OpenAI, `qwen2.5:14b` on Ollama)
+**Model and API** (e.g. `gpt-6.2-sol` on OpenAI, `qwen3.8:27b` on Ollama)
 
 **Source language → target language**
 
